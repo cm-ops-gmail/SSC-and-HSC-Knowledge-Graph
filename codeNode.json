@@ -1,0 +1,127 @@
+{
+  "node": {
+    "id": "unique_identifier",
+    "titleEnglish": "English Topic Name",
+    "titleBangla": "বাংলা বিষয় নাম",
+    "level": "SSC|HSC",
+    "paper": "1st|2nd|General",
+    "chapterNumber": "number",
+    "topicNumber": "number",
+    "difficulty": "basic|intermediate|advanced",
+    "nodeType": "chapter|topic|subtopic|concept|formula",
+    
+    "content": {
+      "descriptionEnglish": "Detailed description in English",
+      "descriptionBangla": "বাংলায় বিস্তারিত বর্ণনা",
+      
+      "prerequisites": [
+        {
+          "id": "prerequisite_node_id",
+          "titleEnglish": "Required Topic",
+          "titleBangla": "প্রয়োজনীয় বিষয়",
+          "importance": "essential|recommended|helpful"
+        }
+      ],
+      
+      "subTopics": [
+        {
+          "id": "subtopic_node_id",
+          "titleEnglish": "Sub-topic Name",
+          "titleBangla": "উপ-বিষয় নাম"
+        }
+      ],
+      
+      "mathematicalTerms": [
+        {
+          "termEnglish": "Mathematical Term",
+          "termBangla": "গাণিতিক পদ",
+          "symbol": "Mathematical symbol",
+          "definition": {
+            "english": "Definition in English",
+            "bangla": "বাংলায় সংজ্ঞা"
+          }
+        }
+      ],
+      
+      "formulas": [
+        {
+          "name": "Formula Name",
+          "latex": "LaTeX representation",
+          "unicode": "Unicode representation",
+          "description": {
+            "english": "When and how to use",
+            "bangla": "কখন এবং কিভাবে ব্যবহার করতে হয়"
+          },
+          "variables": [
+            {
+              "symbol": "x",
+              "meaning": "Variable meaning",
+              "bangla": "চলকের অর্থ"
+            }
+          ]
+        }
+      ],
+      
+      "examples": [
+        {
+          "type": "worked_example|practice_question",
+          "difficulty": "easy|medium|hard",
+          "questionEnglish": "Question in English",
+          "questionBangla": "প্রশ্ন বাংলায়",
+          "solution": {
+            "steps": [
+              {
+                "stepNumber": 1,
+                "descriptionEnglish": "Step description",
+                "descriptionBangla": "ধাপের বর্ণনা",
+                "calculation": "Mathematical calculation"
+              }
+            ],
+            "answerEnglish": "Final answer",
+            "answerBangla": "চূড়ান্ত উত্তর"
+          }
+        }
+      ],
+      
+      "keySummary": {
+        "english": [
+          "Key point 1",
+          "Key point 2"
+        ],
+        "bangla": [
+          "মূল বিষয় ১",
+          "মূল বিষয় ২"
+        ]
+      },
+      
+      "examImportance": {
+        "frequency": "very_high|high|medium|low",
+        "marks": "typical marks allocation",
+        "boards": ["Dhaka", "Rajshahi", "Cumilla", "Jessore", "Chittagong", "Barisal", "Sylhet", "Dinajpur", "Mymensingh"]
+      }
+    },
+    
+    "connections": {
+      "prerequisites": ["node_ids"],
+      "corequisites": ["node_ids"],
+      "nextTopics": ["node_ids"],
+      "relatedTopics": ["node_ids"],
+      "applications": ["node_ids"]
+    },
+    
+    "visualProperties": {
+      "position": {"x": 0, "y": 0},
+      "color": "#hexcolor",
+      "size": "number",
+      "shape": "circle|square|diamond|hexagon"
+    },
+    
+    "metadata": {
+      "createdDate": "ISO date",
+      "lastUpdated": "ISO date",
+      "version": "1.0",
+      "contributors": ["names"],
+      "references": ["textbook pages", "online resources"]
+    }
+  }
+}
